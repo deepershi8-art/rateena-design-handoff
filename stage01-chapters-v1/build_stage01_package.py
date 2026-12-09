@@ -357,7 +357,7 @@ def md2html(md, lang):
     fp(); fl()
     res = "".join(out)
     if ar:   # keep "(Figure NN)" as one LTR unit so its brackets do not jump to the other side of the line in RTL
-        res = re.sub(r"\((<span dir=\"ltr\">Figure [0-9]+B?</span>)\)", r'<span dir="ltr">(\1)</span>', res)
+        res = re.sub(r"\((<span dir=\"ltr\">[^<()]*</span>)\)", r'<span dir="ltr">(\1)</span>', res)
     return res
 
 CSS_ADD = """
