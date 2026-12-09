@@ -1,0 +1,458 @@
+{
+  "tone_spec": {
+    "wave": "sine",
+    "duration_s": 2.0,
+    "fade_ms": 50,
+    "level": 0.5,
+    "sample_rate": 48000
+  },
+  "ch02_sequence": [
+    "01",
+    "02",
+    "03",
+    "03",
+    "04",
+    "05",
+    "03",
+    "03B",
+    "06",
+    "07",
+    "08"
+  ],
+  "ch01_sequence": [],
+  "figures": {
+    "01": {
+      "source_file": "Ch2-Fig0-1.png",
+      "baked_caption": "Figure 0-1",
+      "master": "images/figures/stage01-ch02-fig01.png",
+      "web": "images/figures/stage01-ch02-fig01-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "The empty room, 4 metres long, drawn as a side view between two walls.",
+      "alt_ar": "الغرفة الفاضية، طولها 4 متر، مرسومة من الجنب بين جدارين.",
+      "tone_buttons": []
+    },
+    "02": {
+      "source_file": "Ch2-Fig0-2-with-button.png",
+      "baked_caption": "Figure 0-2",
+      "master": "images/figures/stage01-ch02-fig02.png",
+      "web": "images/figures/stage01-ch02-fig02-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "A bass player at the left wall and a wave 4 metres long, equal to the room length. Button: hear 85.8 Hz.",
+      "alt_ar": "عازف بيز عند الجدار الأيسر وموجة طولها 4 متر تساوي طول الغرفة. زر: اسمع 85.8 هرتز.",
+      "tone_buttons": [
+        {
+          "hz": 85.8,
+          "label": "85.8",
+          "rect_px_1600x900": [
+            1496,
+            135,
+            1582,
+            221
+          ],
+          "rect_pct": [
+            93.5,
+            15.0,
+            5.375,
+            9.556
+          ]
+        }
+      ]
+    },
+    "03": {
+      "source_file": "Ch2-Fig0-3-with-button-dots.png",
+      "baked_caption": "Figure 0-3",
+      "master": "images/figures/stage01-ch02-fig03.png",
+      "web": "images/figures/stage01-ch02-fig03-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "The 4 metre wave and its reflection, with nodes (N) and antinodes (A) marked. Button: hear 85.8 Hz.",
+      "alt_ar": "موجة الـ4 متر وانعكاسها، مع علامات النقاط N وA. زر: اسمع 85.8 هرتز.",
+      "tone_buttons": [
+        {
+          "hz": 85.8,
+          "label": "85.8",
+          "rect_px_1600x900": [
+            1496,
+            135,
+            1582,
+            221
+          ],
+          "rect_pct": [
+            93.5,
+            15.0,
+            5.375,
+            9.556
+          ]
+        }
+      ]
+    },
+    "03B": {
+      "source_file": "Ch2-Fig0-3B-with-button-dots.png",
+      "baked_caption": "Figure 0-3B",
+      "master": "images/figures/stage01-ch02-fig03B.png",
+      "web": "images/figures/stage01-ch02-fig03B-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "A wave 2.67 metres long, one and a half waves across the room, with its reflection. Button: hear 128.6 Hz.",
+      "alt_ar": "موجة طولها 2.67 متر، موجة ونصف بين الجدارين، مع انعكاسها. زر: اسمع 128.6 هرتز.",
+      "tone_buttons": [
+        {
+          "hz": 128.6,
+          "label": "128.6",
+          "rect_px_1600x900": [
+            1496,
+            135,
+            1582,
+            221
+          ],
+          "rect_pct": [
+            93.5,
+            15.0,
+            5.375,
+            9.556
+          ]
+        }
+      ]
+    },
+    "04": {
+      "source_file": "Ch2-Fig0-4-with-button.png",
+      "baked_caption": "Figure 0-4",
+      "master": "images/figures/stage01-ch02-fig04.png",
+      "web": "images/figures/stage01-ch02-fig04-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "A wave 8 metres long, twice the room length, so the room holds half of it. Button: hear 42.9 Hz.",
+      "alt_ar": "موجة طولها 8 متر، ضعف طول الغرفة، فالغرفة تسع نصفها. زر: اسمع 42.9 هرتز.",
+      "tone_buttons": [
+        {
+          "hz": 42.9,
+          "label": "42.9",
+          "rect_px_1600x900": [
+            1496,
+            135,
+            1582,
+            221
+          ],
+          "rect_pct": [
+            93.5,
+            15.0,
+            5.375,
+            9.556
+          ]
+        }
+      ]
+    },
+    "05": {
+      "source_file": "Ch2-Fig0-5-with-button-dots.png",
+      "baked_caption": "Figure 0-5",
+      "master": "images/figures/stage01-ch02-fig05.png",
+      "web": "images/figures/stage01-ch02-fig05-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "The 8 metre wave and its reflection, with nodes and antinodes marked. Button: hear 42.9 Hz.",
+      "alt_ar": "موجة الـ8 متر وانعكاسها، مع علامات النقاط. زر: اسمع 42.9 هرتز.",
+      "tone_buttons": [
+        {
+          "hz": 42.9,
+          "label": "42.9",
+          "rect_px_1600x900": [
+            1496,
+            135,
+            1582,
+            221
+          ],
+          "rect_pct": [
+            93.5,
+            15.0,
+            5.375,
+            9.556
+          ]
+        }
+      ]
+    },
+    "06": {
+      "source_file": "Ch2-Fig0-6-clean-with-buttons.png",
+      "baked_caption": "Figure 0-6",
+      "master": "images/figures/stage01-ch02-fig06.png",
+      "web": "images/figures/stage01-ch02-fig06-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "The first four room modes in a 4 metre room, outgoing waves only: 42.9, 85.8, 128.6 and 171.5 Hz. Four buttons.",
+      "alt_ar": "أول أربعة أنماط رنين في غرفة طولها 4 متر، الموجات الصادرة فقط: 42.9 و85.8 و128.6 و171.5 هرتز. أربعة أزرار.",
+      "tone_buttons": [
+        {
+          "hz": 42.9,
+          "label": "42.9",
+          "rect_px_1600x900": [
+            1496,
+            135,
+            1582,
+            221
+          ],
+          "rect_pct": [
+            93.5,
+            15.0,
+            5.375,
+            9.556
+          ]
+        },
+        {
+          "hz": 85.8,
+          "label": "85.8",
+          "rect_px_1600x900": [
+            1496,
+            242,
+            1582,
+            328
+          ],
+          "rect_pct": [
+            93.5,
+            26.889,
+            5.375,
+            9.556
+          ]
+        },
+        {
+          "hz": 128.6,
+          "label": "128.6",
+          "rect_px_1600x900": [
+            1496,
+            349,
+            1582,
+            436
+          ],
+          "rect_pct": [
+            93.5,
+            38.778,
+            5.375,
+            9.667
+          ]
+        },
+        {
+          "hz": 171.5,
+          "label": "171.5",
+          "rect_px_1600x900": [
+            1496,
+            456,
+            1582,
+            543
+          ],
+          "rect_pct": [
+            93.5,
+            50.667,
+            5.375,
+            9.667
+          ]
+        }
+      ]
+    },
+    "07": {
+      "source_file": "Ch2-Fig0-7-v7-human-outside.png",
+      "baked_caption": "Figure 0-7",
+      "master": "images/figures/stage01-ch02-fig07.png",
+      "web": "images/figures/stage01-ch02-fig07-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "The first four room modes with their reflections, nodes and antinodes marked, with a 1.75 metre person outside the left wall for scale. Four buttons.",
+      "alt_ar": "أول أربعة أنماط رنين مع انعكاساتها وعلامات النقاط، وشخص طوله 1.75 متر خارج الجدار الأيسر للمقارنة. أربعة أزرار.",
+      "tone_buttons": [
+        {
+          "hz": 42.9,
+          "label": "42.9",
+          "rect_px_1600x900": [
+            1496,
+            203,
+            1582,
+            289
+          ],
+          "rect_pct": [
+            93.5,
+            22.556,
+            5.375,
+            9.556
+          ]
+        },
+        {
+          "hz": 85.8,
+          "label": "85.8",
+          "rect_px_1600x900": [
+            1496,
+            341,
+            1582,
+            428
+          ],
+          "rect_pct": [
+            93.5,
+            37.889,
+            5.375,
+            9.667
+          ]
+        },
+        {
+          "hz": 128.6,
+          "label": "128.6",
+          "rect_px_1600x900": [
+            1496,
+            480,
+            1582,
+            566
+          ],
+          "rect_pct": [
+            93.5,
+            53.333,
+            5.375,
+            9.556
+          ]
+        },
+        {
+          "hz": 171.5,
+          "label": "171.5",
+          "rect_px_1600x900": [
+            1496,
+            619,
+            1582,
+            705
+          ],
+          "rect_pct": [
+            93.5,
+            68.778,
+            5.375,
+            9.556
+          ]
+        }
+      ]
+    },
+    "08": {
+      "source_file": "Ch2-Fig0-8-v3-human-outside.png",
+      "baked_caption": "Figure 0-8",
+      "master": "images/figures/stage01-ch02-fig08.png",
+      "web": "images/figures/stage01-ch02-fig08-{w}.{jpg|webp}",
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "alt_en": "The same four room modes in a 12 metre room: 14.3, 28.6, 42.9 and 57.2 Hz, with a person outside the left wall for scale. Four buttons.",
+      "alt_ar": "نفس أنماط الرنين الأربعة في غرفة طولها 12 متر: 14.3 و28.6 و42.9 و57.2 هرتز، وشخص خارج الجدار الأيسر للمقارنة. أربعة أزرار.",
+      "tone_buttons": [
+        {
+          "hz": 14.2917,
+          "label": "14.3",
+          "rect_px_1600x900": [
+            1496,
+            203,
+            1582,
+            289
+          ],
+          "rect_pct": [
+            93.5,
+            22.556,
+            5.375,
+            9.556
+          ]
+        },
+        {
+          "hz": 28.5833,
+          "label": "28.6",
+          "rect_px_1600x900": [
+            1496,
+            341,
+            1582,
+            428
+          ],
+          "rect_pct": [
+            93.5,
+            37.889,
+            5.375,
+            9.667
+          ]
+        },
+        {
+          "hz": 42.875,
+          "label": "42.9",
+          "rect_px_1600x900": [
+            1496,
+            480,
+            1582,
+            566
+          ],
+          "rect_pct": [
+            93.5,
+            53.333,
+            5.375,
+            9.556
+          ]
+        },
+        {
+          "hz": 57.1667,
+          "label": "57.2",
+          "rect_px_1600x900": [
+            1496,
+            619,
+            1582,
+            705
+          ],
+          "rect_pct": [
+            93.5,
+            68.778,
+            5.375,
+            9.556
+          ]
+        }
+      ]
+    }
+  }
+}

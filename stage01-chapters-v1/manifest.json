@@ -1,0 +1,442 @@
+{
+  "banners": {
+    "ch01": {
+      "status": "ok",
+      "original_size": [
+        2167,
+        725
+      ],
+      "original_ratio": 2.989,
+      "source_size": [
+        2167,
+        725
+      ],
+      "full": [
+        {
+          "w": 360,
+          "h": 120,
+          "upscaled": false
+        },
+        {
+          "w": 390,
+          "h": 130,
+          "upscaled": false
+        },
+        {
+          "w": 412,
+          "h": 138,
+          "upscaled": false
+        },
+        {
+          "w": 430,
+          "h": 144,
+          "upscaled": false
+        },
+        {
+          "w": 540,
+          "h": 181,
+          "upscaled": false
+        },
+        {
+          "w": 640,
+          "h": 214,
+          "upscaled": false
+        },
+        {
+          "w": 720,
+          "h": 241,
+          "upscaled": false
+        },
+        {
+          "w": 768,
+          "h": 257,
+          "upscaled": false
+        },
+        {
+          "w": 834,
+          "h": 279,
+          "upscaled": false
+        },
+        {
+          "w": 1024,
+          "h": 343,
+          "upscaled": false
+        },
+        {
+          "w": 1112,
+          "h": 372,
+          "upscaled": false
+        },
+        {
+          "w": 1194,
+          "h": 399,
+          "upscaled": false
+        },
+        {
+          "w": 1280,
+          "h": 428,
+          "upscaled": false
+        },
+        {
+          "w": 1366,
+          "h": 457,
+          "upscaled": false
+        },
+        {
+          "w": 1440,
+          "h": 482,
+          "upscaled": false
+        },
+        {
+          "w": 1536,
+          "h": 514,
+          "upscaled": false
+        },
+        {
+          "w": 1668,
+          "h": 558,
+          "upscaled": false
+        },
+        {
+          "w": 1920,
+          "h": 642,
+          "upscaled": false
+        },
+        {
+          "w": 2048,
+          "h": 685,
+          "upscaled": false
+        },
+        {
+          "w": 2206,
+          "h": 738,
+          "upscaled": true
+        },
+        {
+          "w": 2560,
+          "h": 856,
+          "upscaled": true
+        }
+      ]
+    },
+    "ch02": {
+      "status": "ok",
+      "original_size": [
+        2206,
+        713
+      ],
+      "original_ratio": 3.094,
+      "source_size": [
+        2206,
+        713
+      ],
+      "full": [
+        {
+          "w": 360,
+          "h": 116,
+          "upscaled": false
+        },
+        {
+          "w": 390,
+          "h": 126,
+          "upscaled": false
+        },
+        {
+          "w": 412,
+          "h": 133,
+          "upscaled": false
+        },
+        {
+          "w": 430,
+          "h": 139,
+          "upscaled": false
+        },
+        {
+          "w": 540,
+          "h": 175,
+          "upscaled": false
+        },
+        {
+          "w": 640,
+          "h": 207,
+          "upscaled": false
+        },
+        {
+          "w": 720,
+          "h": 233,
+          "upscaled": false
+        },
+        {
+          "w": 768,
+          "h": 248,
+          "upscaled": false
+        },
+        {
+          "w": 834,
+          "h": 270,
+          "upscaled": false
+        },
+        {
+          "w": 1024,
+          "h": 331,
+          "upscaled": false
+        },
+        {
+          "w": 1112,
+          "h": 359,
+          "upscaled": false
+        },
+        {
+          "w": 1194,
+          "h": 386,
+          "upscaled": false
+        },
+        {
+          "w": 1280,
+          "h": 414,
+          "upscaled": false
+        },
+        {
+          "w": 1366,
+          "h": 442,
+          "upscaled": false
+        },
+        {
+          "w": 1440,
+          "h": 465,
+          "upscaled": false
+        },
+        {
+          "w": 1536,
+          "h": 496,
+          "upscaled": false
+        },
+        {
+          "w": 1668,
+          "h": 539,
+          "upscaled": false
+        },
+        {
+          "w": 1920,
+          "h": 621,
+          "upscaled": false
+        },
+        {
+          "w": 2048,
+          "h": 662,
+          "upscaled": false
+        },
+        {
+          "w": 2206,
+          "h": 713,
+          "upscaled": false
+        },
+        {
+          "w": 2560,
+          "h": 827,
+          "upscaled": true
+        }
+      ]
+    }
+  },
+  "figures": {
+    "01": {
+      "source": "Ch2-Fig0-1.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        59,
+        38,
+        999,
+        102
+      ]
+    },
+    "02": {
+      "source": "Ch2-Fig0-2-with-button.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        58,
+        38,
+        1000,
+        103
+      ]
+    },
+    "03": {
+      "source": "Ch2-Fig0-3-with-button-dots.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        58,
+        38,
+        1000,
+        103
+      ]
+    },
+    "03B": {
+      "source": "Ch2-Fig0-3B-with-button-dots.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        58,
+        37,
+        1000,
+        103
+      ]
+    },
+    "04": {
+      "source": "Ch2-Fig0-4-with-button.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        58,
+        38,
+        1000,
+        103
+      ]
+    },
+    "05": {
+      "source": "Ch2-Fig0-5-with-button-dots.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        58,
+        37,
+        1000,
+        103
+      ]
+    },
+    "06": {
+      "source": "Ch2-Fig0-6-clean-with-buttons.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        58,
+        38,
+        1000,
+        103
+      ]
+    },
+    "07": {
+      "source": "Ch2-Fig0-7-v7-human-outside.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        58,
+        37,
+        1000,
+        103
+      ]
+    },
+    "08": {
+      "source": "Ch2-Fig0-8-v3-human-outside.png",
+      "size": [
+        1600,
+        900
+      ],
+      "widths": [
+        480,
+        640,
+        800,
+        960,
+        1200,
+        1600
+      ],
+      "placeholder_header_removed": true,
+      "changed_box_px": [
+        58,
+        37,
+        1000,
+        103
+      ]
+    }
+  }
+}

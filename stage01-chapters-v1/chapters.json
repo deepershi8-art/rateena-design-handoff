@@ -1,0 +1,56 @@
+{
+  "stage": {
+    "number": "01",
+    "of": 8,
+    "name_en": "SPACE AND ROOM PROGRAMME",
+    "name_ar": "المساحات وبرنامج الغرف",
+    "of_en": "STAGE 01 OF 08",
+    "of_ar": "الجزء 01 من 08"
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "id": "ch01",
+      "text_kind": "combined",
+      "title_full_en": "Chapter 1: Why Room Size Matters",
+      "title_full_ar": "الفصل الأول: ليه حجم الغرفة مهم؟",
+      "title_en": "Why Room Size Matters",
+      "title_ar": "ليه حجم الغرفة مهم؟",
+      "strip_en": "Why room size matters",
+      "strip_ar": "ليه حجم الغرفة مهم",
+      "banner_src": "Stage01-ch01.png",
+      "text_en": "texts/stage01-ch01-en.md",
+      "text_ar": "texts/stage01-ch01-ar.md",
+      "figures": [],
+      "banner_exports": "images/banners/ch01/"
+    },
+    {
+      "n": 2,
+      "id": "ch02",
+      "text_kind": "split",
+      "title_full_en": "Chapter 2: The Room's Natural Resonance",
+      "title_full_ar": "الفصل الثاني: الرنين الطبيعي للغرفة",
+      "title_en": "The Room's Natural Resonance",
+      "title_ar": "الرنين الطبيعي للغرفة",
+      "strip_en": "Natural resonance",
+      "strip_ar": "الرنين الطبيعي",
+      "banner_src": "Stage01-ch02.png",
+      "text_en": "texts/stage01-ch02-en.md",
+      "text_ar": "texts/stage01-ch02-ar.md",
+      "figures": [
+        "01",
+        "02",
+        "03",
+        "03",
+        "04",
+        "05",
+        "03",
+        "03B",
+        "06",
+        "07",
+        "08"
+      ],
+      "banner_exports": "images/banners/ch02/"
+    }
+  ]
+}

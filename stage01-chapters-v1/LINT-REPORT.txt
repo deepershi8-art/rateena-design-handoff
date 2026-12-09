@@ -1,0 +1,32 @@
+RATEENA SOUND | Stage 01 package lint report
+
+ch01-ar: 13 lines, 0 figure placements, 0 inline (Figure NN) references
+ch01-en: 13 lines, 0 figure placements, 0 inline (Figure NN) references
+ch02-ar: 80 lines, 11 figure placements, 11 inline (Figure NN) references
+ch02-en: 80 lines, 11 figure placements, 11 inline (Figure NN) references
+
+OK   ch01: figure placement order identical in EN and AR: none
+OK   ch01: inline (Figure NN) references identical in EN and AR: none
+INFO ch01: paragraph blocks EN 6 / AR 6
+OK   ch02: figure placement order identical in EN and AR: ['01', '02', '03', '03', '04', '05', '03', '03B', '06', '07', '08']
+OK   ch02: inline (Figure NN) references identical in EN and AR: ['01', '02', '03', '03', '04', '05', '03', '03B', '06', '07', '08']
+INFO ch02: 11 placements of 9 unique figures: 01, 02, 03, 03, 04, 05, 03, 03B, 06, 07, 08
+INFO ch02: paragraph blocks EN 27 / AR 27
+INFO ch02: block 12 numbers differ (EN only ['1'], AR only []): wording difference, not necessarily an error
+INFO ch02: block 21 numbers differ (EN only ['2'], AR only []): wording difference, not necessarily an error
+OK   ch01-ar: Western digits only
+OK   ch02-ar: Western digits only
+NOTE ch01: bold markers EN 0 vs AR 2 (the Arabic text bolds 'حجم الهواء وكثافة الهدوء', the English does not). Kept verbatim.
+
+Figure files:
+  OK   Figure 01: Ch2-Fig0-1.png
+  OK   Figure 02: Ch2-Fig0-2-with-button.png
+  OK   Figure 03: Ch2-Fig0-3-with-button-dots.png
+  OK   Figure 03B: Ch2-Fig0-3B-with-button-dots.png
+  OK   Figure 04: Ch2-Fig0-4-with-button.png
+  OK   Figure 05: Ch2-Fig0-5-with-button-dots.png
+  OK   Figure 06: Ch2-Fig0-6-clean-with-buttons.png
+  OK   Figure 07: Ch2-Fig0-7-v7-human-outside.png
+  OK   Figure 08: Ch2-Fig0-8-v3-human-outside.png
+
+RESULT: 0 error(s)

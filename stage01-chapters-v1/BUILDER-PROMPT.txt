@@ -1,0 +1,99 @@
+Prompt for Grok App Builder: RATEENA SOUND, add Stage 01 Chapters 1 and 2 (v1)
+
+Copy everything below the line into the App Builder.
+
+---
+
+You are adding **Stage 01 "Space and Room Programme" (AR: المساحات وبرنامج الغرف), Chapters 1 and 2** to the **RATEENA SOUND** app, in English and Arabic. The approved package is `stage01-chapters-v1` in the design handoff repository:
+
+- Folder: {{FOLDER_URL}}
+- Release: {{RELEASE_URL}}
+- ZIP: {{ZIP_URL}}
+
+Treat its texts, headers, figures, reference pages (`stage01-ch01-en.html`, `stage01-ch01-ar.html`, `stage01-ch02-en.html`, `stage01-ch02-ar.html`), `RESPONSIVE-SPEC.md`, `chapters.json` and `figures.json` as the source of truth, and reproduce them faithfully.
+
+## Hard constraints (read first)
+1. **Keep everything already in the app unchanged.** Add Stage 01 Chapters 1 and 2 only. Do not restyle, move, rename or remove existing screens, Stage 00 chapters, assets or navigation.
+2. **Do not modify, overwrite, push to, or publish** the existing application or its repository (including `deepershi8-art/rateena-sound-2`) without explicit written approval from the owner. Work on a separate branch or preview, show the result, and wait for approval.
+3. **Do not publish anything publicly** (prototype, preview link, store build) without explicit permission.
+4. **Use the images exactly as supplied.** Do not redraw, recolour, crop, retouch, re-letter or re-generate the logo, the headers or the figures.
+5. **The scattered, partly reversed letters of "SNARE" in the Chapter 1 header are intentional.** They show the sound spreading and needing distance to form fully. Use the image as is and never "fix" or re-letter it.
+6. **No unnecessary libraries, external services, CDNs, analytics or web fonts.** Use only the app's existing stack. Fonts are bundled locally in `fonts/`.
+7. **"RATEENA" is always written in Latin letters**, in English and Arabic alike. Never transliterate it.
+8. **No long dashes anywhere in the app.** Never use an em dash, an en dash or a spaced hyphen as a dash, in any text, label, title, alt text or strip name. Use a comma, a full stop, a colon or a line break.
+
+## What to add
+Stage 01 is reached from Screen 04 (Stages List). Each chapter is one Chapter Page (Screen 05), in EN and AR, 4 screens in total.
+
+| Ch | EN title | AR title | Strip label EN | Strip label AR | Header |
+|---|---|---|---|---|---|
+| 01 | Why Room Size Matters | ليه حجم الغرفة مهم؟ | Why room size matters | ليه حجم الغرفة مهم | `images/banners/ch01/` (2167 x 725) |
+| 02 | The Room's Natural Resonance | الرنين الطبيعي للغرفة | Natural resonance | الرنين الطبيعي | `images/banners/ch02/` (2206 x 713) |
+
+Texts, verbatim:
+- Chapter 1: `texts/stage01-ch01-en.md`, `texts/stage01-ch01-ar.md`
+- Chapter 2: `texts/stage01-ch02-en.md`, `texts/stage01-ch02-ar.md`
+
+**Numbers are Western digits (42.9) everywhere, including the Arabic text.** This is approved.
+
+## Screen layout (top to bottom) and scroll behaviour
+The screen has three fixed rows: **top bar · scrolling page · bottom strip**. The top bar and the bottom chapter strip stay fixed. **The whole page scrolls** inside the middle row, not only the inside of the card.
+
+At the top of the chapter, in this order:
+1. **Top bar**: BACK on one side, `EN | عربي` centred, the logo on the other side.
+2. **Header banner**: the full chapter header, uncropped.
+3. **Stage and chapter label block** on black, directly under the header: the large thin stage number "01", the stage name "SPACE AND ROOM PROGRAMME" (AR "المساحات وبرنامج الغرف"), the chapter number "CHAPTER 0N" (AR "الفصل 0N") and the chapter title.
+4. **Chapter card**: warm white `#F5F2EC`. Kicker `CHAPTER 0N`, title, bronze rule, then the body text and figures. About 120 px padding after the last paragraph.
+5. **Bottom strip**: black, swiped between chapters. About 4 items are visible on a phone, more on wider screens.
+
+Scroll behaviour:
+- **Scrolling down:** the header and the stage/chapter label block move up together and leave the screen.
+- **Pinned title:** when the label block has left the top, a compact black bar slides down and stays pinned at the top of the scrolling area, above the text, for the rest of the chapter. It shows the chapter number and title, e.g. "CHAPTER 02 · THE ROOM'S NATURAL RESONANCE" (AR, RTL: "الفصل 02 · الرنين الطبيعي للغرفة"). The separator is a middle dot.
+- **Scrolling back to the top:** the pinned bar slides back up out of view, and the header plus the label block return, restoring the original opening stack.
+- **How:** pure CSS `position: sticky` on a zero height wrapper between the label block and the card, holding an absolutely positioned bar that slides in with a transform transition, plus a little JavaScript with `IntersectionObserver` (root = the scrolling page) that toggles the bar when the label block leaves or re-enters the top. No libraries. With `prefers-reduced-motion: reduce` the bar switches without sliding.
+- The reference pages `stage01-chNN-{en,ar}.html` implement this exactly; copy their structure and CSS (`.page`, `.stagelabel`, `.pin`, `.pinbar`).
+
+The bottom strip lists the Stage 01 chapters. Only Chapters 1 and 2 are in this package. Keep the strip ready for the remaining Stage 01 chapters as their texts arrive, and do not invent content for them.
+
+## Header banners: full image, never cropped
+- **Show the full header, uncropped, at its native ratio, at every breakpoint** (phone, tablet, desktop). Scale it to the full width of the screen, edge to edge. The height comes from the image's own ratio: `width:100%; height:auto`. No height cap, no `object-fit: cover`, no crop, no padding.
+- Native ratios: Chapter 1 is 2167 x 725 (2.989 : 1), Chapter 2 is 2206 x 713 (3.094 : 1). Do not force them to one ratio.
+- Never mirror the banners in Arabic.
+- Exports for each chapter: PNG master `stage01-chNN-banner-full.png`, plus JPG and WebP at 360, 390, 412, 430, 540, 640, 720, 768, 834, 1024, 1112, 1194, 1280, 1366, 1440, 1536, 1668, 1920, 2048, 2206 and 2560 px wide. Serve WebP with a JPG fallback through `<picture>` with `srcset` and `sizes="100vw"`.
+
+## Figures (Chapter 2 only; Chapter 1 has no figures)
+Nine unique figures, 11 placements. The order is the same in EN and AR: **01, 02, 03, 03, 04, 05, 03, 03B, 06, 07, 08**. In the text files each placement is marked `[[figure:NN]]`. Replace the marker with the figure. Keep the inline "(Figure NN)" in the paragraph as written.
+
+| Text reference | File | Master size |
+|---|---|---|
+| Figure 01 | `images/figures/stage01-ch02-fig01.png` | 1600 x 900 |
+| Figure 02 | `images/figures/stage01-ch02-fig02.png` | 1600 x 900 |
+| Figure 03 | `images/figures/stage01-ch02-fig03.png` | 1600 x 900 |
+| Figure 04 | `images/figures/stage01-ch02-fig04.png` | 1600 x 900 |
+| Figure 05 | `images/figures/stage01-ch02-fig05.png` | 1600 x 900 |
+| Figure 03B | `images/figures/stage01-ch02-fig03B.png` | 1600 x 900 |
+| Figure 06 | `images/figures/stage01-ch02-fig06.png` | 1600 x 900 |
+| Figure 07 | `images/figures/stage01-ch02-fig07.png` | 1600 x 900 |
+| Figure 08 | `images/figures/stage01-ch02-fig08.png` | 1600 x 900 |
+
+- **High resolution.** Each figure has a lossless PNG master at 1600 x 900 (the largest source available) plus JPG and WebP at 480, 640, 800, 960, 1200 and 1600 px. Use the responsive sizes through `srcset`/`sizes` and keep the master available. Never use a downscaled-only copy.
+- **Tap to zoom:** tapping or clicking a figure opens it full screen on black at the lossless master, with a CLOSE button.
+- The baked "Chapter 2 | Figure placeholder" header has already been removed from these package figures. Do not add any header back.
+- The Hz play buttons are drawn into the figures. Invisible buttons sit over them in the reference pages (positions in `figures.json`). Pressing one plays a pure sine tone for 2.0 s. Keep that behaviour if the app supports audio.
+- Figures are not mirrored in Arabic.
+
+## Responsive assets for phone, tablet and desktop
+Use the supplied ladders for all display classes:
+- Phone: 390 and 430 wide, at 1x, 2x and 3x.
+- Tablet: 768, 834 and 1024, portrait and landscape.
+- Desktop: 1280, 1440, 1920 and 2560.
+Let the browser choose from `srcset` by device pixel ratio. Details are in `RESPONSIVE-SPEC.md`.
+
+## Arabic and RTL
+- `dir="rtl"`: mirror the top bar, card alignment, list indents and strip order (chapter 01 starts on the right). Flip the back chevron.
+- Do not mirror banners or figures.
+- Keep Latin terms (RATEENA, Nodes (N), Antinodes (A), standing wave, Figure NN) in Latin letters inside LTR isolated spans.
+- The EN | عربي switch keeps the same chapter.
+
+## Deliverable
+Build these 4 screens in a non-production branch or preview and send screenshots at 390 x 844 (phone), 834 x 1112 (tablet) and 1440 x 900 (desktop), EN and AR, for approval. Do not merge, deploy or publish until the owner approves.
