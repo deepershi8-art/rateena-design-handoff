@@ -27,7 +27,7 @@ Local package for Grok App Builder. It adds Stage 01 "Space and Room Programme" 
 1. The baked "Chapter 2 | Figure placeholder" header is removed from all nine figures, in this package only. The originals stay untouched.
 2. Numbers are Western digits (42.9), even in the Arabic text.
 3. The Arabic stage name "المساحات وبرنامج الغرف" is confirmed.
-4. (Reversed at 05:55.) The stage and chapter label block stays, directly under the header: stage number, stage name, chapter number, chapter title. The whole page scrolls, and a compact chapter title bar pins to the top once the label block has scrolled away. See `RESPONSIVE-SPEC.md` section 1.
+4. (Reversed at 05:55, then changed at 06:17.) The black label block directly under the header shows **only the stage**: the number 01 and the stage name, no chapter number or chapter title. The whole page scrolls, and a compact chapter title bar pins to the top once the label block has scrolled away. See `RESPONSIVE-SPEC.md` section 1.
 5. Headers: the full header is shown uncropped at its native ratio at every breakpoint, full width, edge to edge.
 6. The scattered "SNARE" letters in the Chapter 1 header are intentional and must never be altered.
 

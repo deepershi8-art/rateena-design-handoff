@@ -490,7 +490,7 @@ def page(ch, lang, md):
 <header><span class="back"><svg viewBox="0 0 10 10"><path d="M7 1 3 5l4 4" fill="none" stroke="#C2AD90" stroke-width="1.2"/></svg>{back}</span><span class="lang">{langsw}</span><img class="logo" src="rateena-logo.svg" alt="RATEENA SOUND"></header>
 <div class="page">
 {banner_html(ch, rtl)}
-<div class="stagelabel"><span class="n">{STAGE["number"]}</span><span class="col"><span class="st">{html.escape(STAGE["name_ar" if rtl else "name_en"])}</span><span class="ch">{kicker}</span><span class="ct">{html.escape(title.upper() if not rtl else title)}</span></span></div>
+<div class="stagelabel"><span class="n">{STAGE["number"]}</span><span class="col"><span class="st">{html.escape(STAGE["name_ar" if rtl else "name_en"])}</span></span></div>
 <div class="pin" aria-hidden="true"><div class="pinbar"><span>{kicker}</span><span class="sep">·</span><span>{html.escape(title.upper() if not rtl else title)}</span></div></div>
 <div class="cardwrap"><article class="card"><div class="scroll"><p class="kicker">{kicker}</p><h2>{html.escape(title)}</h2><div class="rule"></div>{body}</div></article></div>
 </div>

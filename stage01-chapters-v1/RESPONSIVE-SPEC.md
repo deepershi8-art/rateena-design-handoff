@@ -12,19 +12,19 @@ Opening stack, top to bottom, inside the scrolling page:
 |---|---|---|
 | 1 | Top bar (fixed) | BACK on one side, `EN | عربي` centred, RATEENA logo on the other side. 76 px on phones, up to 92 px. |
 | 2 | Header banner | The chapter header, **full width, edge to edge, at its native ratio**, uncropped. |
-| 3 | Stage and chapter label block | On black, directly under the header. Large thin stage number "01", then the stage name "SPACE AND ROOM PROGRAMME" (AR "المساحات وبرنامج الغرف"), the chapter number "CHAPTER 02" (AR "الفصل 02") and the chapter title "THE ROOM'S NATURAL RESONANCE" (AR "الرنين الطبيعي للغرفة"). |
+| 3 | Stage label block (stage only) | On black, directly under the header. **Only the stage:** the large thin stage number "01" and the stage name "SPACE AND ROOM PROGRAMME" (AR "المساحات وبرنامج الغرف"). It does not show the chapter number or the chapter title, because the chapter tabs are in the bottom strip (Deeper, 9 Dec 2026, 06:17), (AR "الرنين الطبيعي للغرفة"). |
 | 4 | Compact pinned title bar | Sticky, zero height in the flow, hidden at the top. |
 | 5 | Chapter card | Warm white `#F5F2EC`, radius 14 px. Kicker `CHAPTER 0N`, title, bronze rule, body text and figures. 120 px bottom padding after the last paragraph. |
 | 6 | Bottom strip (fixed) | Black. Meta row `CHAPTERS` and the counter, then the horizontally scrolling chapter items. As before. |
 
 Scroll behaviour:
-- **Scrolling down:** the header and the stage/chapter label block move up together and leave the screen.
+- **Scrolling down:** the header and the stage label block move up together and leave the screen.
 - **Pinned title:** once the label block has left the top, the compact black bar slides down into view and stays pinned at the top of the scrolling area, above the text, for the rest of the chapter. It reads "CHAPTER 02 · THE ROOM'S NATURAL RESONANCE" (AR, RTL: "الفصل 02 · الرنين الطبيعي للغرفة"). The separator is a middle dot.
 - **Scrolling back to the top:** the pinned bar slides back up out of view, and the header plus the label block return, restoring the original opening stack.
 - **Implementation:** pure CSS `position: sticky; top: 0` on a zero height `.pin` wrapper that sits between the label block and the card, with an absolutely positioned `.pinbar` inside it (`transform: translateY(-100%)` hidden, `translateY(0)` shown, transition .32 s). A little JavaScript with `IntersectionObserver` (root = the scrolling page, threshold 0) observes the label block and toggles `.on` on `.pin` when the label is no longer visible. Fallback: a passive scroll listener. No libraries.
 - **Reduced motion:** `@media (prefers-reduced-motion: reduce)` removes the transition, so the bar appears and disappears without sliding.
 - The card no longer scrolls internally; it grows with its content and the page scrolls.
-- Note: the card keeps its own kicker and title ("CHAPTER 02" and "The Room's Natural Resonance") as in Stage 00, so at the top the chapter title appears in the label block and again in the card. Say if the card title should be removed.
+- The card keeps its own chapter kicker and title ("CHAPTER 02" and "The Room's Natural Resonance") as in Stage 00. The pinned bar on scroll shows the chapter title, as agreed on the call.
 
 ## 2. Header banners
 

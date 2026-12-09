@@ -42,12 +42,12 @@ The screen has three fixed rows: **top bar · scrolling page · bottom strip**. 
 At the top of the chapter, in this order:
 1. **Top bar**: BACK on one side, `EN | عربي` centred, the logo on the other side.
 2. **Header banner**: the full chapter header, uncropped.
-3. **Stage and chapter label block** on black, directly under the header: the large thin stage number "01", the stage name "SPACE AND ROOM PROGRAMME" (AR "المساحات وبرنامج الغرف"), the chapter number "CHAPTER 0N" (AR "الفصل 0N") and the chapter title.
+3. **Stage label block** on black, directly under the header. It shows **the stage only**: the large thin stage number "01" and the stage name "SPACE AND ROOM PROGRAMME" (AR "المساحات وبرنامج الغرف"). Do not put the chapter number or the chapter title in this block; the chapter tabs are in the bottom strip.
 4. **Chapter card**: warm white `#F5F2EC`. Kicker `CHAPTER 0N`, title, bronze rule, then the body text and figures. About 120 px padding after the last paragraph.
 5. **Bottom strip**: black, swiped between chapters. About 4 items are visible on a phone, more on wider screens.
 
 Scroll behaviour:
-- **Scrolling down:** the header and the stage/chapter label block move up together and leave the screen.
+- **Scrolling down:** the header and the stage label block move up together and leave the screen.
 - **Pinned title:** when the label block has left the top, a compact black bar slides down and stays pinned at the top of the scrolling area, above the text, for the rest of the chapter. It shows the chapter number and title, e.g. "CHAPTER 02 · THE ROOM'S NATURAL RESONANCE" (AR, RTL: "الفصل 02 · الرنين الطبيعي للغرفة"). The separator is a middle dot.
 - **Scrolling back to the top:** the pinned bar slides back up out of view, and the header plus the label block return, restoring the original opening stack.
 - **How:** pure CSS `position: sticky` on a zero height wrapper between the label block and the card, holding an absolutely positioned bar that slides in with a transform transition, plus a little JavaScript with `IntersectionObserver` (root = the scrolling page) that toggles the bar when the label block leaves or re-enters the top. No libraries. With `prefers-reduced-motion: reduce` the bar switches without sliding.
