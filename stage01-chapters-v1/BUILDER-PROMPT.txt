@@ -6,9 +6,9 @@ Copy everything below the line into the App Builder.
 
 You are adding **Stage 01 "Space and Room Programme" (AR: المساحات وبرنامج الغرف), Chapters 1 and 2** to the **RATEENA SOUND** app, in English and Arabic. The approved package is `stage01-chapters-v1` in the design handoff repository:
 
-- Folder: {{FOLDER_URL}}
-- Release: {{RELEASE_URL}}
-- ZIP: {{ZIP_URL}}
+- Folder: https://github.com/deepershi8-art/rateena-design-handoff/tree/main/stage01-chapters-v1
+- Release: https://github.com/deepershi8-art/rateena-design-handoff/releases/tag/stage01-chapters-v1
+- ZIP: https://github.com/deepershi8-art/rateena-design-handoff/releases/download/stage01-chapters-v1/RATEENA-Stage01-Chapters-v1.zip
 
 Treat its texts, headers, figures, reference pages (`stage01-ch01-en.html`, `stage01-ch01-ar.html`, `stage01-ch02-en.html`, `stage01-ch02-ar.html`), `RESPONSIVE-SPEC.md`, `chapters.json` and `figures.json` as the source of truth, and reproduce them faithfully.
 
