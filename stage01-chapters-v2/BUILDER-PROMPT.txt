@@ -1,0 +1,106 @@
+Prompt for Grok App Builder: RATEENA SOUND, add Stage 01 Chapters 3 and 4 (v2)
+
+Copy everything below the line into the App Builder.
+
+---
+
+You are adding **Chapter 3 and Chapter 4 of Stage 01 "Space and Room Programme" (AR: المساحات وبرنامج الغرف)** to the **RATEENA SOUND** app, in English and Arabic. The approved package is `stage01-chapters-v2` in the design handoff repository. It contains Chapters 1 to 4. Open it from these exact addresses:
+
+- Folder: https://github.com/deepershi8-art/rateena-design-handoff/tree/main/stage01-chapters-v2
+- Release: https://github.com/deepershi8-art/rateena-design-handoff/releases/tag/stage01-chapters-v2
+- ZIP (everything in one file): https://github.com/deepershi8-art/rateena-design-handoff/releases/download/stage01-chapters-v2/RATEENA-Stage01-Chapters-v2.zip
+- Raw files, if you need them one by one (replace the name at the end):
+  - Chapter 3 text, EN: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/texts/stage01-ch03-en.md
+  - Chapter 3 text, AR: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/texts/stage01-ch03-ar.md
+  - Chapter 4 text, EN: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/texts/stage01-ch04-en.md
+  - Chapter 4 text, AR: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/texts/stage01-ch04-ar.md
+  - Reference pages: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/stage01-ch03-en.html, https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/stage01-ch03-ar.html, https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/stage01-ch04-en.html, https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/stage01-ch04-ar.html
+  - Chapter data: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/chapters.json
+  - Layout rules: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/RESPONSIVE-SPEC.md
+  - Chapter 3 headers: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/images/banners/ch03/stage01-ch03-banner-desktop-1500.webp (also .jpg), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/images/banners/ch03/stage01-ch03-banner-tablet-800.webp (also .jpg), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/images/banners/ch03/stage01-ch03-banner-mobile-780.webp (also .jpg and .png), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/images/banners/ch03/stage01-ch03-banner-full.png
+  - Chapter 4 headers: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/images/banners/ch04/stage01-ch04-banner-desktop-1500.webp (also .jpg), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/images/banners/ch04/stage01-ch04-banner-tablet-800.webp (also .jpg), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/images/banners/ch04/stage01-ch04-banner-mobile-780.webp (also .jpg and .png), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v2/images/banners/ch04/stage01-ch04-banner-full.png
+
+Treat the texts, headers, the four reference pages (`stage01-ch03-en.html`, `stage01-ch03-ar.html`, `stage01-ch04-en.html`, `stage01-ch04-ar.html`), `RESPONSIVE-SPEC.md` and `chapters.json` as the source of truth, and reproduce them faithfully.
+
+## Hard constraints (read first)
+1. **Keep everything already in the app unchanged.** Add Stage 01 Chapters 3 and 4 only. Do not restyle, move, rename or remove existing screens, Stage 00 chapters, Stage 01 Chapters 1 and 2, assets or navigation. There is exactly one allowed change to existing screens: the bottom chapter strip of Stage 01 now lists four chapters instead of two, and its counter reads "NN / 04" (for example "02 / 04"). Nothing else on the Chapter 1 and Chapter 2 screens changes. If Stage 01 Chapters 1 and 2 are not in the app yet, add them exactly as they are in this package (`stage01-ch01-*.html`, `stage01-ch02-*.html`, `texts/`, `images/`), and do not alter them.
+2. **Keep the approved designs.** Reuse the existing Chapter Page (Screen 05) design, colours, fonts, spacing and behaviour exactly as already approved for Stage 00 and Stage 01. Do not invent a new layout for the new chapters.
+3. **Do not modify, overwrite, push to, or publish** the existing application or its repository (including `deepershi8-art/rateena-sound-2`) without explicit written approval from the owner. Work on a separate branch or preview, show the result, and wait for approval.
+4. **Do not publish anything publicly** (prototype, preview link, store build) without explicit permission.
+5. **Use the images exactly as supplied.** Do not redraw, recolour, crop, retouch, re-letter or re-generate the logo or the headers.
+6. **No unnecessary libraries, external services, CDNs, analytics or web fonts.** Use only the app's existing stack. Fonts are the ones already bundled with the app (also in the package `fonts/`).
+7. **"RATEENA" is always written in Latin letters**, in English and Arabic alike. Never transliterate it.
+8. **No long dashes anywhere in the app.** Never use an em dash, an en dash or a spaced hyphen as a dash, in any text, label, title, alt text or strip name. Use a comma, a full stop, a colon or a line break.
+
+## What to add
+Each chapter is one Chapter Page (Screen 05), in EN and AR, 4 new screens in total, reached from the Stage 01 chapter strip.
+
+| Ch | EN title | AR title | Strip label EN | Strip label AR | Header files |
+|---|---|---|---|---|---|
+| 03 | The Live Room: The Heart of the House | غرفة العزف الحيّة: قلب البيت | The live room | غرفة العزف الحيّة | `images/banners/ch03/` (1500 x 484) |
+| 04 | Is the Live Room Big Enough for an Orchestra? | هل غرفة العزف بتكفي للأوركسترا؟ | Big enough for an orchestra? | تكفي للأوركسترا؟ | `images/banners/ch04/` (1500 x 484) |
+
+Texts, verbatim (use them exactly, do not rewrite, shorten or "fix" the wording):
+- Chapter 3: `texts/stage01-ch03-en.md`, `texts/stage01-ch03-ar.md`
+- Chapter 4: `texts/stage01-ch04-en.md`, `texts/stage01-ch04-ar.md`
+
+Short standalone lines such as "1. Bass has room" or "Why these dimensions?" are sub-headings (the reference pages render them as `h3`). Keep that.
+
+**Numbers are Western digits (42.9, 540) everywhere, including the Arabic text.** Ratios such as "1 : 1.54 : 2.22" stay in one left to right unit inside Arabic text (as in the reference pages).
+
+## Screen layout (top to bottom) and scroll behaviour
+The screen has three fixed rows: **top bar, scrolling page, bottom strip**. The top bar and the bottom chapter strip stay fixed. **The whole page scrolls** inside the middle row, not only the inside of the card.
+
+At the top of the chapter, in this order:
+1. **Top bar**: BACK on one side, `EN | عربي` centred, the logo on the other side.
+2. **Header banner**: the full chapter header, uncropped.
+3. **Stage label block** on black, directly under the header. It shows **the stage only**: the large thin stage number "01" and the stage name "SPACE AND ROOM PROGRAMME" (AR "المساحات وبرنامج الغرف"). Do not put the chapter number or the chapter title in this block.
+4. **Chapter card**: warm white `#F5F2EC`. Kicker `CHAPTER 0N` (AR "الفصل 0N"), title, bronze rule, then the body text and the figure placeholders. About 120 px padding after the last paragraph.
+5. **Bottom strip**: black, swiped between chapters, now four chapters (01 to 04). The current chapter is highlighted. Counter "03 / 04" or "04 / 04".
+
+Scroll behaviour:
+- **Scrolling down:** the header and the stage label block move up together and leave the screen.
+- **Pinned title:** when the label block has left the top, a compact black bar slides down and stays pinned at the top of the scrolling area, above the text, for the rest of the chapter. It shows the chapter number and title, for example "CHAPTER 03 · THE LIVE ROOM: THE HEART OF THE HOUSE" (AR, RTL: "الفصل 03 · غرفة العزف الحيّة: قلب البيت"). The separator is a middle dot.
+- **Scrolling back to the top:** the pinned bar slides back up out of view, and the header plus the label block return.
+- **How:** pure CSS `position: sticky` on a zero height wrapper between the label block and the card, holding an absolutely positioned bar that slides in with a transform transition, plus a little JavaScript with `IntersectionObserver` (root = the scrolling page). No libraries. With `prefers-reduced-motion: reduce` the bar switches without sliding.
+- The reference pages implement this exactly; copy their structure and CSS (`.page`, `.stagelabel`, `.pin`, `.pinbar`).
+
+## Header banners: full image, never cropped, 3 display sizes
+Each of the two new chapters has one header in **three display sizes** (desktop, tablet, mobile), each as WebP with a JPG fallback:
+
+| Display | File (WebP, JPG fallback has the same name) | Size |
+|---|---|---|
+| Desktop | `stage01-chNN-banner-desktop-1500.webp` / `.jpg` | 1500 x 484 (the native size, the artwork is not upscaled) |
+| Tablet | `stage01-chNN-banner-tablet-800.webp` / `.jpg` | 800 x 258 |
+| Mobile | `stage01-chNN-banner-mobile-780.webp` / `.jpg` (also `.png`) | 780 x 252 |
+
+Also supplied: the lossless PNG master `stage01-chNN-banner-full.png` (1500 x 484). Use it as the original and for any zoom or share view.
+
+Rules:
+- **Show the full header, uncropped, at its native ratio (3.099 : 1), at every breakpoint**: scale it to the full width of the screen, edge to edge, with `width:100%; height:auto`. No height cap, no `object-fit: cover`, no crop, no padding, no phone crop.
+- Serve it with `<picture>`: a WebP `<source>` and a JPG `<source>`, each with `srcset` of the three files using width descriptors (`...-mobile-780.webp 780w, ...-tablet-800.webp 800w, ...-desktop-1500.webp 1500w`) and `sizes="100vw"`, so the browser picks the file by screen width and pixel density. The fallback `<img>` uses the tablet JPG, with width 1500 and height 484. Chapter 4 works the same way with its own files.
+- Never mirror the headers in Arabic. The logo, "STAGE 01", the stage name, the chapter number and the title are baked into the artwork. Do not redraw or retype them.
+- CSS: `.banner{background:#000;display:flex;justify-content:center} .banner img{display:block;width:100%;height:auto}`.
+- Displayed height at full width: 390 px wide is 126 px high, 430 is 139, 768 is 248, 834 is 269, 1024 is 330, 1440 is 465, 1920 is 620.
+- The Chapter 1 and Chapter 2 headers keep their existing exports; do not change them.
+
+## Figure placeholders (Chapter 3 only)
+The real figures are not ready yet and will be supplied later. For now each figure spot is a **simple placeholder box with the figure label as plain text**. Do not draw, generate or invent any figure, chart, diagram or image, and do not add buttons, audio or zoom to them.
+- Style: dashed bronze (`#8A7558`) border, radius 10 px, very light bronze tint, the label centred in Montserrat, and a small second line "PLACEHOLDER, TO BE REPLACED LATER" (AR: "مكان مؤقت، سيتم استبداله لاحقاً"). The reference pages already contain this (`.ph`, `.phl`, `.phn`). Copy it.
+- Keep each placeholder exactly where it is in the text. The label text is fixed and is the same in the data attribute (`data-placeholder`), so each box can be swapped for its real figure later without touching the text.
+- The labels, in order, EN: "Figure CH.3-1", "Figure CH.3-2", "Interactive Figure 1", "Interactive Figure 2", "Interactive Figure 3", "Interactive Figure 4", "Interactive Figure 5".
+- The labels, in order, AR: "Figure ch.3-1", "Figure ch.3-2", "Interactive Figure 1", "Interactive Figure 2", "Interactive Figure 3", "Interactive Figure 4", "Interactive Figure 5". The labels stay in Latin letters and left to right, even inside Arabic pages.
+- In the text files each placeholder is marked `[[placeholder:LABEL]]`. Replace the marker with the box. Chapter 4 has no figures and no placeholders.
+- Placeholders are not mirrored in Arabic.
+
+## Responsive display
+Phone, tablet and desktop all use the same layout as the existing Stage 01 chapters (see `RESPONSIVE-SPEC.md`): phone 320 to 599, tablet 600 to 1279 (768, 834, 1024), desktop 1280 and above (1280, 1440, 1920, 2560). The card text column and the strip behave as in Stage 01 Chapters 1 and 2.
+
+## Arabic and RTL
+- `dir="rtl"`: mirror the top bar, card alignment, list indents and strip order (chapter 01 starts on the right). Flip the back chevron.
+- Do not mirror the headers or the placeholders.
+- Keep Latin terms (RATEENA, Live Room, Play Room, Philip Newell, Recording Studio Design, hi-hat, Gobos, Variable Acoustics, Figure labels) in Latin letters inside left to right isolated spans.
+- The EN | عربي switch keeps the same chapter. The counter "NN / 04" is always left to right.
+
+## Deliverable
+Build the 4 new screens (Chapter 3 and Chapter 4, EN and AR) in a non-production branch or preview, plus the updated four chapter strip on the existing Stage 01 screens. Send screenshots at 390 x 844 (phone), 834 x 1112 (tablet) and 1440 x 900 (desktop), EN and AR, for approval. Do not merge, deploy or publish until the owner approves.
