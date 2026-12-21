@@ -1,0 +1,59 @@
+Prompt for Grok App Builder: RATEENA SOUND, add Stage 01 Chapter 5 (v3)
+
+Copy everything below the line into the App Builder.
+
+---
+
+You are adding **Chapter 5 of Stage 01 "Space and Room Programme" (AR: المساحات وبرنامج الغرف)** to the **RATEENA SOUND** app, in English and Arabic. The approved package is `stage01-chapters-v3` in the design handoff repository. It contains Chapters 1 to 5. Open it from these exact addresses:
+
+- Folder: https://github.com/deepershi8-art/rateena-design-handoff/tree/main/stage01-chapters-v3
+- Release: https://github.com/deepershi8-art/rateena-design-handoff/releases/tag/stage01-chapters-v3
+- ZIP (everything in one file): https://github.com/deepershi8-art/rateena-design-handoff/releases/download/stage01-chapters-v3/RATEENA-Stage01-Chapters-v3.zip
+- Raw files for Chapter 5:
+  - Chapter 5 text, EN: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/texts/stage01-ch05-en.md
+  - Chapter 5 text, AR: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/texts/stage01-ch05-ar.md
+  - Reference pages: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/stage01-ch05-en.html, https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/stage01-ch05-ar.html
+  - Chapter data: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/chapters.json
+  - Layout rules: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/RESPONSIVE-SPEC.md
+  - Chapter 5 headers: https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/images/banners/ch05/stage01-ch05-banner-desktop-1500.webp (also .jpg), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/images/banners/ch05/stage01-ch05-banner-tablet-800.webp (also .jpg), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/images/banners/ch05/stage01-ch05-banner-mobile-780.webp (also .jpg and .png), https://raw.githubusercontent.com/deepershi8-art/rateena-design-handoff/main/stage01-chapters-v3/images/banners/ch05/stage01-ch05-banner-full.png
+
+Treat the texts, headers, the two reference pages (`stage01-ch05-en.html`, `stage01-ch05-ar.html`), `RESPONSIVE-SPEC.md` and `chapters.json` as the source of truth, and reproduce them faithfully.
+
+## Hard constraints (read first)
+1. **Keep everything already in the app unchanged.** Add Stage 01 Chapter 5 only. Do not restyle, move, rename or remove existing screens, Stage 00 chapters, Stage 01 Chapters 1 to 4, assets or navigation. There is exactly one allowed change to existing Stage 01 screens: the bottom chapter strip of Stage 01 now lists five chapters instead of four, and its counter reads "NN / 05" (for example "05 / 05"). Nothing else on Chapters 1 to 4 changes.
+2. **Keep the approved designs.** Reuse the existing Chapter Page (Screen 05) design, colours, fonts, spacing and behaviour exactly as already approved for Stage 00 and Stage 01. Do not invent a new layout for Chapter 5.
+3. **Do not modify, overwrite, push to, or publish** the existing application or its repository (including `deepershi8-art/rateena-sound-2`) without explicit written approval from the owner. Work on a separate branch or preview, show the result, and wait for approval.
+4. **Do not publish anything publicly** (prototype, preview link, store build) without explicit permission.
+5. **Use the images exactly as supplied.** Do not redraw, recolour, crop, retouch, re-letter or re-generate the logo or the Chapter 5 header.
+6. **No unnecessary libraries, external services, CDNs, analytics or web fonts.** Use only the app's existing stack and bundled fonts.
+7. **"RATEENA" is always written in Latin letters**, in English and Arabic alike. Never transliterate it.
+8. **No long dashes anywhere in the app.** Never use an em dash, an en dash or a spaced hyphen as a dash, in any text, label, title, alt text or strip name. Use a comma, a full stop, a colon or a line break.
+
+## What to add
+Add 2 new screens (Chapter 5, EN and AR), reached from the Stage 01 bottom chapter strip:
+
+| Ch | EN title | AR title | Strip label EN | Strip label AR | Header files |
+|---|---|---|---|---|---|
+| 05 | The Control Room: Where the Truth Is Told | غرفة التحكّم، هنا بنسمع الحقيقة | The control room | غرفة التحكّم | `images/banners/ch05/` (2100 x 678 master; 1500, 800, 780 web) |
+
+Texts, verbatim (use them exactly, do not rewrite, shorten or alter the wording):
+- Chapter 5 EN: `texts/stage01-ch05-en.md`
+- Chapter 5 AR: `texts/stage01-ch05-ar.md`
+
+Keep the three sub-headings rendered as `h3` ("Control Room Dimensions at RATEENA", "Why Did We Choose These Dimensions?", "What Does an Accurate Listening Room Require, and What Has RATEENA Done?" and their Arabic equivalents). Keep the two external reference links (EBU Tech 3276 and ITU-R BS.1116-3) intact and clickable. Chapter 5 has no figures and no placeholders.
+
+**Numbers are Western digits (7.00, 5.71, 39.97, 127.90, 7.5) everywhere, including the Arabic text.**
+
+## Screen layout (top to bottom) and scroll behaviour
+- Three fixed rows: **top bar, scrolling page, bottom strip**. The whole page scrolls inside the middle row.
+- Full uncropped Chapter 5 header banner at the top, followed directly by the black stage label block ("01 SPACE AND ROOM PROGRAMME" / "01 المساحات وبرنامج الغرف"). Header and stage label scroll together; the compact chapter title pins at the top once scrolled past.
+- Bottom chapter strip lists Chapters 01 to 05 with counter "NN / 05" (always left to right).
+
+## Arabic and RTL
+- `dir="rtl"`: mirror the top bar, card alignment, list indents and strip order (chapter 01 starts on the right). Flip the back chevron.
+- Do not mirror the header banner.
+- Keep Latin terms (RATEENA, Sweet Spot, EBU, European Broadcasting Union, EBU Tech 3276, ITU, International Telecommunication Union, ITU-R, ITU-R BS.1116-3, URLs) in Latin letters inside left to right isolated spans.
+- The EN | عربي switch keeps the same chapter.
+
+## Deliverable
+Build the 2 new screens (Chapter 5, EN and AR) in a non-production branch or preview, plus the updated five-chapter strip on existing Stage 01 screens. Send screenshots at 390 x 844 (phone), 834 x 1112 (tablet) and 1440 x 900 (desktop), EN and AR, for approval. Do not merge, deploy or publish until the owner approves.

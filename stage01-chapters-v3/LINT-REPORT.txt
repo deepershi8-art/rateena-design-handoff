@@ -1,0 +1,55 @@
+RATEENA SOUND | Stage 01 package lint report
+
+ch01-ar: 13 lines, 0 figure placements, 0 inline (Figure NN) references
+ch01-en: 13 lines, 0 figure placements, 0 inline (Figure NN) references
+ch02-ar: 80 lines, 11 figure placements, 11 inline (Figure NN) references
+ch02-en: 80 lines, 11 figure placements, 11 inline (Figure NN) references
+ch03-ar: 69 lines, 0 figure placements, 0 inline (Figure NN) references
+ch03-en: 65 lines, 0 figure placements, 0 inline (Figure NN) references
+ch04-ar: 15 lines, 0 figure placements, 0 inline (Figure NN) references
+ch04-en: 15 lines, 0 figure placements, 0 inline (Figure NN) references
+ch05-ar: 34 lines, 0 figure placements, 0 inline (Figure NN) references
+ch05-en: 34 lines, 0 figure placements, 0 inline (Figure NN) references
+
+OK   ch01: figure placement order identical in EN and AR: none
+OK   ch01: inline (Figure NN) references identical in EN and AR: none
+OK   ch01: placeholder order identical in EN and AR: none
+INFO ch01: paragraph blocks EN 6 / AR 6
+OK   ch02: figure placement order identical in EN and AR: ['01', '02', '03', '03', '04', '05', '03', '03B', '06', '07', '08']
+OK   ch02: inline (Figure NN) references identical in EN and AR: ['01', '02', '03', '03', '04', '05', '03', '03B', '06', '07', '08']
+INFO ch02: 11 placements of 9 unique figures: 01, 02, 03, 03, 04, 05, 03, 03B, 06, 07, 08
+OK   ch02: placeholder order identical in EN and AR: none
+INFO ch02: paragraph blocks EN 27 / AR 27
+INFO ch02: block 12 numbers differ (EN only ['1'], AR only []): wording difference, not necessarily an error
+INFO ch02: block 21 numbers differ (EN only ['2'], AR only []): wording difference, not necessarily an error
+OK   ch03: figure placement order identical in EN and AR: none
+OK   ch03: inline (Figure NN) references identical in EN and AR: none
+OK   ch03: placeholder order identical in EN and AR: ['Figure CH.3-1', 'Figure CH.3-2', 'Interactive Figure 1', 'Interactive Figure 2', 'Interactive Figure 3', 'Interactive Figure 4', 'Interactive Figure 5']
+INFO ch03: paragraph blocks EN 25 / AR 27  <-- DIFFERENT, check
+OK   ch04: figure placement order identical in EN and AR: none
+OK   ch04: inline (Figure NN) references identical in EN and AR: none
+OK   ch04: placeholder order identical in EN and AR: none
+INFO ch04: paragraph blocks EN 7 / AR 7
+OK   ch05: figure placement order identical in EN and AR: none
+OK   ch05: inline (Figure NN) references identical in EN and AR: none
+OK   ch05: placeholder order identical in EN and AR: none
+INFO ch05: paragraph blocks EN 15 / AR 15
+OK   ch01-ar: Western digits only
+OK   ch02-ar: Western digits only
+OK   ch03-ar: Western digits only
+OK   ch04-ar: Western digits only
+OK   ch05-ar: Western digits only
+NOTE ch01: bold markers EN 0 vs AR 2 (the Arabic text bolds 'حجم الهواء وكثافة الهدوء', the English does not). Kept verbatim.
+
+Figure files:
+  OK   Figure 01: Ch2-Fig0-1.png
+  OK   Figure 02: Ch2-Fig0-2-with-button.png
+  OK   Figure 03: Ch2-Fig0-3-with-button-dots.png
+  OK   Figure 03B: Ch2-Fig0-3B-with-button-dots.png
+  OK   Figure 04: Ch2-Fig0-4-with-button.png
+  OK   Figure 05: Ch2-Fig0-5-with-button-dots.png
+  OK   Figure 06: Ch2-Fig0-6-clean-with-buttons.png
+  OK   Figure 07: Ch2-Fig0-7-v7-human-outside.png
+  OK   Figure 08: Ch2-Fig0-8-v3-human-outside.png
+
+RESULT: 0 error(s)
